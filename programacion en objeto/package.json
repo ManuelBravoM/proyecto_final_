@@ -1,0 +1,28 @@
+{
+  "name": "sistema-gestion-vehiculos",
+  "version": "1.0.0",
+  "description": "Sistema de gestión de alquiler de vehículos - Proyecto Final",
+  "main": "dist/main.js",
+  "scripts": {
+    "build": "tsc",
+    "start": "node dist/main.js",
+    "dev": "ts-node src/main.ts",
+    "clean": "rimraf dist"
+  },
+  "keywords": [
+    "typescript",
+    "oop",
+    "herencia",
+    "polimorfismo",
+    "patrones-diseño",
+    "arquitectura"
+  ],
+  "author": "Grupo de Desarrollo",
+  "license": "MIT",
+  "devDependencies": {
+    "@types/node": "^20.0.0",
+    "rimraf": "^5.0.0",
+    "ts-node": "^10.9.0",
+    "typescript": "^5.0.0"
+  }
+}
